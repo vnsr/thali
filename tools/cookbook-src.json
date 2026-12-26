@@ -423,6 +423,136 @@
         }
       ],
       "notes": "Small form (about 15–20 × 10–15 cm): use ½× with 2 eggs and bake about 35–40 min. Cracks are only cosmetic; cover them with berries. Topping: warm frozen berries with a little honey, or a thin layer of Skyr with vanilla. More protein: use Skyr instead of Frischkäse (a bit firmer and tangier). With vanilla whey you can swap 20 g of the Speisestärke for 30 g whey and leave out the Vanillezucker, but it gets firmer."
+    },
+    {
+      "id": "r:cb-mandelplaetzchen",
+      "rev": 1,
+      "ts": "2026-12-26T09:00:00Z",
+      "name": "Mandelplätzchen ohne Mehl (almond cookies)",
+      "emoji": "🍪",
+      "cat": "Baking",
+      "desc": "Buttery, tender almond cookies made only with gemahlene Mandeln, no other flour.",
+      "time": "20 min + 45 min chilling + 12 min baking per tray",
+      "pan": "2 baking trays lined with baking paper",
+      "servings": 28,
+      "unit": "cookie",
+      "units": "cookies",
+      "bake": 0.93,
+      "ing": [
+        {
+          "name": "Butter, melted",
+          "amt": 120,
+          "u": "g",
+          "g": 120,
+          "fid": "t:butter"
+        },
+        {
+          "name": "Sugar",
+          "amt": 100,
+          "u": "g",
+          "g": 100,
+          "fid": "t:sugar"
+        },
+        {
+          "name": "Gemahlene Mandeln (ground almonds)",
+          "amt": 300,
+          "u": "g",
+          "g": 300,
+          "fid": "t:almonds"
+        },
+        {
+          "name": "Egg (size M)",
+          "amt": 1,
+          "u": "",
+          "g": 55,
+          "fid": "t:egg-boiled-or-raw"
+        },
+        {
+          "name": "Vanilla extract (or 1 packet Vanillezucker)",
+          "amt": 1,
+          "u": "tsp",
+          "g": 4,
+          "n": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Salt",
+          "amt": 0.25,
+          "u": "tsp",
+          "g": 1.5,
+          "n": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Cinnamon (optional)",
+          "amt": 0.5,
+          "u": "tsp",
+          "g": 1.3,
+          "n": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Puderzucker, for dusting",
+          "amt": 30,
+          "u": "g",
+          "g": 30,
+          "fid": "t:sugar"
+        }
+      ],
+      "steps": [
+        {
+          "t": "Cool the butter mix",
+          "c": "Stir the sugar into the melted butter and let it cool until just lukewarm, so the egg doesn't scramble. Undissolved sugar is fine.",
+          "sec": 600
+        },
+        {
+          "t": "Add egg and flavour",
+          "c": "Whisk in the egg, vanilla, salt and cinnamon until smooth and glossy."
+        },
+        {
+          "t": "Add the almonds",
+          "c": "Stir in the ground almonds until you have a soft, slightly sticky dough."
+        },
+        {
+          "t": "Chill",
+          "c": "Cover and refrigerate 45 min, until firm. Don't skip this: with melted butter and no flour, warm dough spreads flat.",
+          "sec": 2700
+        },
+        {
+          "t": "Preheat",
+          "c": "Heat the oven to 170 °C Ober-/Unterhitze (150 °C Umluft) and line two trays with baking paper."
+        },
+        {
+          "t": "Shape",
+          "c": "Roll walnut-sized balls (about 20 g), space them 4 cm apart and flatten gently to about 1 cm thick."
+        },
+        {
+          "t": "Bake",
+          "c": "Bake one tray at a time on the middle rack for 11–13 min, until the edges are lightly golden and the centres still look soft. Keep the second tray in the fridge meanwhile.",
+          "sec": 720
+        },
+        {
+          "t": "Cool, then dust",
+          "c": "Leave them on the tray for 15 min without touching them: they are fragile while hot and firm up as they cool. Dust with Puderzucker once cool.",
+          "sec": 900
+        }
+      ],
+      "notes": "Dough too sticky after chilling? Add 1–2 tbsp more almonds. Too crumbly? Add 1 tsp milk. Variations: press a whole almond on top, add orange zest, or make a dent and fill it with jam before baking. They keep about 1 week in a tin."
     }
   ]
 }
